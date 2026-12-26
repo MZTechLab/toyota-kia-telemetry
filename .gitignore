@@ -1,0 +1,16 @@
+.env*
+*.json
+*.db*
+*.sqlite*
+*.log
+*.pem
+*.key
+*.tar*
+*.csv
+*.har
+*.txt
+private/
+data/
+.venv*/
+__pycache__/
+.cache/

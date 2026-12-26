@@ -1,0 +1,10 @@
+*
+!static/
+!setup.py
+!toyota/
+!kia/
+toyota/*
+kia/*
+!*/index.html
+!*/app.py
+!kia/test_locks.py
