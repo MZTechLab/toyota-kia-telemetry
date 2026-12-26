@@ -1,8 +1,22 @@
+**Polski** · [English](README.en.md)
+
 # Toyota · MyToyota EU
 
 [Podłącz konto i uruchom panel](../README.md#mytoyota) · [Panel lokalny](http://127.0.0.1:8787/)
 
 ![Stan samochodu i wykres poziomu paliwa na danych demonstracyjnych](../docs/toyota.png)
+
+## Toyota na mapie
+
+Kliknij **Mapa** przy wybranym przejeździe. Zielony punkt oznacza start, pomarańczowy koniec, a niebieska linia łączy punkty GPS zwrócone przez MyToyota.
+
+![Przykładowa trasa przez Warszawę z zaznaczonym początkiem i końcem](../docs/toyota-route.png)
+
+**Pokaż ostatni parking** przybliża ostatnią pozycję zgłoszoną przez samochód. Czas nad mapą mówi, kiedy zarejestrowano pozycję. Auto mogło się od tego czasu przemieścić.
+
+![Przykładowa pozycja zaparkowanej Toyoty przy Stadionie Narodowym](../docs/toyota-parking.png)
+
+*Na zrzutach pokazano symulację w Warszawie. Trasę demonstracyjną wyznaczono za pomocą [OSRM](https://project-osrm.org/). Mapa i dane © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
 
 ## Wyniki testu na C-HR 1.8 Hybrid z 2022 roku
 

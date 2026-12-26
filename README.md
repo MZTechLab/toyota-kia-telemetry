@@ -1,3 +1,5 @@
+**Polski** · [English](README.en.md)
+
 # Telemetria Toyoty i Kia w Dockerze
 
 Dwa niezależne panele WWW po polsku dla europejskich kont **MyToyota** i **Kia Connect**. Każdy pobiera dane z chmury producenta, zapisuje historię w SQLite i pokazuje ją w przeglądarce. Możesz uruchomić jeden panel albo oba. Wystarczy Docker z Compose, bez Home Assistanta i adaptera OBD.
@@ -7,6 +9,18 @@ Dwa niezależne panele WWW po polsku dla europejskich kont **MyToyota** i **Kia 
 ![Toyota — przykładowy przebieg, paliwo, zasięg i stan drzwi](docs/toyota.png)
 
 *Wszystkie zrzuty powstały w przeglądarce na fikcyjnych danych. Nie zawierają rzeczywistych tras, lokalizacji ani identyfikatorów aut.*
+
+## Toyota na mapie
+
+Kliknij **Mapa** przy wybranym przejeździe. Zielony punkt oznacza start, pomarańczowy koniec, a niebieska linia łączy punkty GPS zwrócone przez MyToyota.
+
+![Przykładowa trasa przez Warszawę z zaznaczonym początkiem i końcem](docs/toyota-route.png)
+
+**Pokaż ostatni parking** przybliża ostatnią pozycję zgłoszoną przez samochód. Czas nad mapą mówi, kiedy zarejestrowano pozycję. Auto mogło się od tego czasu przemieścić.
+
+![Przykładowa pozycja zaparkowanej Toyoty przy Stadionie Narodowym](docs/toyota-parking.png)
+
+*Na zrzutach pokazano symulację w Warszawie. Trasę demonstracyjną wyznaczono za pomocą [OSRM](https://project-osrm.org/). Mapa i dane © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).*
 
 ## Co udało się odczytać i sprawdzić
 
@@ -24,10 +38,10 @@ To obserwacje z dwóch konkretnych samochodów, zebrane podczas rozwoju projektu
 ## Jak podłączyć własne konto
 
 1. W aplikacji producenta sprawdź, czy pojazd jest przypisany do Twojego konta i widać aktualne dane. Każdy panel zakłada **jeden samochód na koncie**. Potrzebujesz e-maila i hasła producenta. Kreator nie obsługuje interaktywnego logowania SSO ani dodatkowego wyzwania OTP.
-2. Przygotuj Git, Docker z BuildKit oraz Docker Compose v2. Pobierz kod.
+2. Przygotuj Git, Docker z BuildKit oraz Docker Compose v2. Skopiuj adres z **Code → HTTPS** i zastąp nim `ADRES_REPOZYTORIUM` w poleceniu poniżej.
 
 ```bash
-git clone https://github.com/michalzubryk/toyota-kia-telemetry.git
+git clone ADRES_REPOZYTORIUM
 cd toyota-kia-telemetry
 ```
 
