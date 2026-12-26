@@ -38,10 +38,10 @@ To obserwacje z dwóch konkretnych samochodów, zebrane podczas rozwoju projektu
 ## Jak podłączyć własne konto
 
 1. W aplikacji producenta sprawdź, czy pojazd jest przypisany do Twojego konta i widać aktualne dane. Każdy panel zakłada **jeden samochód na koncie**. Potrzebujesz e-maila i hasła producenta. Kreator nie obsługuje interaktywnego logowania SSO ani dodatkowego wyzwania OTP.
-2. Przygotuj Git, Docker z BuildKit oraz Docker Compose v2. Skopiuj adres z **Code → HTTPS** i zastąp nim `ADRES_REPOZYTORIUM` w poleceniu poniżej.
+2. Przygotuj Git, Docker z BuildKit oraz Docker Compose v2. Pobierz kod projektu.
 
 ```bash
-git clone ADRES_REPOZYTORIUM
+git clone https://github.com/MZTechLab/toyota-kia-telemetry.git
 cd toyota-kia-telemetry
 ```
 

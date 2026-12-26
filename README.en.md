@@ -38,10 +38,10 @@ These results came from two cars during development. Equipment, region, subscrip
 ## Connect your account
 
 1. Check that the manufacturer's mobile app shows your car and current data. Each dashboard expects **one vehicle per account**. You need your manufacturer account email and password. The wizard cannot handle interactive SSO or extra OTP prompts.
-2. Install Git, Docker with BuildKit and Docker Compose v2. Copy the URL from **Code → HTTPS** and replace `REPOSITORY_URL` below.
+2. Install Git, Docker with BuildKit and Docker Compose v2. Clone the project.
 
 ```bash
-git clone REPOSITORY_URL
+git clone https://github.com/MZTechLab/toyota-kia-telemetry.git
 cd toyota-kia-telemetry
 ```
 
